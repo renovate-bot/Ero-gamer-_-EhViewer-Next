@@ -32,7 +32,7 @@ option(XZ_TOOL_XZDEC OFF)
 FetchContent_Declare(
         liblzma
         GIT_REPOSITORY https://github.com/tukaani-project/xz.git
-        GIT_TAG 4b73f2ec19a99ef465282fbce633e8deb33691b3 # v5.8.3
+        GIT_TAG v5.8.5 # v5.8.3
 )
 
 FetchContent_MakeAvailable(liblzma)
